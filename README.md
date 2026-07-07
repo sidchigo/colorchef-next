@@ -20,6 +20,7 @@ Colorchef is a modular, all-in-one color and UI utility tool designed for indie 
 -   🌒 Convert palettes to dark themes instantly
 -   🔘 Checkout styled buttons with instant previews
 -   📐 Generate golden-ratio palettes from images
+-   🎬 Generate palettes from cinema posters
 -   ⚡ Lightweight and responsive interface
 -   📋 One-click copy for code snippets (CSS, HEX)
 
@@ -67,6 +68,9 @@ Use golden ratio to:
 -   Use random palettes
 -   Use your images to generate custom palette from that
 
+### 🎬 Cinema
+-   Extract color palettes directly from movie posters/backdrops using a custom clustering pipeline. 
+-   Powered by a decoupled backend - see [colorchef-server](https://github.com/sidchigo/colorchef-server) and [colorchef-data](https://github.com/sidchigo/colorchef-data) for architecture details.
 ---
 
 ## 🛠️ Tech Stack
@@ -88,7 +92,7 @@ Use golden ratio to:
 | Dark Palette | ![DarkPalette](public/images/darkpalette.png) |
 | Buttons      | ![Buttons](public/images/buttons.png)         |
 | Golden Ratio | ![GoldenRatio](public/images/goldenRatio.png) |
-
+| Cinema       | ![Cinema](public/images/cinema.png) |
 ---
 
 ## 🚀 Getting Started
